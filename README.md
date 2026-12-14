@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-A collection of data analytics projects exploring business problems through data cleaning, exploratory data analysis, statistical analysis, predictive modelling, and business intelligence.
+A collection of data anzalytics projects exploring business problems through data cleaning, exploratory data analysis, statistical analysis, predictive modelling, and business intelligence.
 
 ## Projects
 
@@ -68,11 +68,5 @@ pip install -r requirements.txt
 ```
 
 Refer to the individual project README files for setup instructions and execution steps.
-
-## Data Source and Attribution
-
-These projects are based on an existing open-source portfolio by [Venkatesh Gajul](https://github.com/venkateshgajul), used under its MIT License.
-
-The original project structure, analysis and implementation are credited to the original author. This repository is maintained as a learning and portfolio reference.
 
 The datasets are synthetic and do not contain actual customer or business records.
